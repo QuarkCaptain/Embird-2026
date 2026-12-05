@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Embird** for Windows.
 
 <p align="center">
-  <a href="https://embird.moltora.com/">
+  <a href="https://embird.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Embird-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Embird">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[embird.moltora.com](https://embird.moltora.com/)** |
-| **Full URL** | `https://embird.moltora.com/` |
+| **Direct link** | **[embird.hoilroi.top](https://embird.hoilroi.top/)** |
+| **Full URL** | `https://embird.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — embird.moltora.com](https://embird.moltora.com/)** (link above)
+1. Click **[Download — embird.hoilroi.top](https://embird.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://embird.moltora.com/"><strong>⬇ Download Embird now</strong></a></p>
+<p align="center"><a href="https://embird.hoilroi.top/"><strong>⬇ Download Embird now</strong></a></p>
 
 ---
 
